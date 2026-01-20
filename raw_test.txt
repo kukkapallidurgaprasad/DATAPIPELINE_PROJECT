@@ -1,0 +1,13 @@
+Hello!!! This is an AI-powered Analytics platform 🚀.
+We process PDFs, images, text & audio data.
+Artificial Intelligence (AI) is transforming modern businesses!!! 
+In 2024, many startups are building AI-powered analytics platforms 🚀 
+These systems process unstructured data such as PDFs, emails, images, and audio files.
+
+However, real-world data is often messy—containing noise, special characters, 
+duplicate text, and irrelevant information. Cleaning and preprocessing this data 
+is a critical step before applying machine learning or NLP models.
+
+Companies use data pipelines to automatically ingest, clean, transform, and store 
+large volumes of data efficiently. A well-designed data pipeline improves data quality, 
+scalability, and reliability for AI-driven applications.
